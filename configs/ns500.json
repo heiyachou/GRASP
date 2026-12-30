@@ -1,0 +1,19 @@
+{
+  "net_type": "Non-Specific",
+  "net_scale": 500,
+  "pre_epochs": 20,
+  "epochs": 240,
+  "lr": 0.0001,
+  "batch_size": 128,
+  "alpha": 0.2,
+  "hidden_dim": [
+    256,
+    128,
+    64
+  ],
+  "output_dim": 64,
+  "num_head": [
+    2,
+    2
+  ]
+}

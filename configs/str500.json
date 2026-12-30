@@ -1,0 +1,19 @@
+{
+  "net_type": "STRING",
+  "net_scale": 500,
+  "pre_epochs": 20,
+  "epochs": 240,
+  "lr": 0.0001,
+  "batch_size": 32,
+  "alpha": 0.1,
+  "hidden_dim": [
+    128,
+    64,
+    32
+  ],
+  "output_dim": 32,
+  "num_head": [
+    3,
+    3
+  ]
+}
